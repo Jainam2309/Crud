@@ -1,0 +1,198 @@
+/* ===========================
+   🌟 General Page Styling
+   =========================== */
+body {
+  background-color: #f8f9fa;
+  font-family: "Poppins", sans-serif;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===========================
+   🌟 Header Section
+   =========================== */
+header {
+  background: linear-gradient(135deg, #6c63ff, #4a47a3);
+  color: white;
+  text-align: center;
+  padding: 2.5rem 1rem;
+  border-radius: 0 0 16px 16px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+header h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+  letter-spacing: 0.5px;
+}
+
+header p {
+  font-size: 1rem;
+  opacity: 0.9;
+  margin: 0;
+}
+
+/* ===========================
+   🌟 Product Section
+   =========================== */
+.product-section {
+  padding: 3rem 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section-header {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+}
+
+.section-header:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.section-header h2 {
+  font-weight: 600;
+  color: #3d3b8e;
+  margin-bottom: 0.3rem;
+}
+
+.section-header p {
+  font-size: 1rem;
+  color: #6c757d;
+  margin-bottom: 1.5rem;
+}
+
+/* ===========================
+   🌟 Filter Bar
+   =========================== */
+.d-flex.gap-3 {
+  background: #fdfdfd;
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  padding: 1rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.d-flex.gap-3 input[type="text"],
+.d-flex.gap-3 select {
+  border-radius: 8px;
+  border: 1px solid #ced4da;
+  padding: 0.5rem 0.75rem;
+  transition: 0.2s ease-in-out;
+}
+
+.d-flex.gap-3 input[type="text"]:focus,
+.d-flex.gap-3 select:focus {
+  border-color: #6c63ff;
+  box-shadow: 0 0 0 0.2rem rgba(108, 99, 255, 0.2);
+}
+
+.d-flex.gap-3 button {
+  border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.d-flex.gap-3 button:hover {
+  background-color: #6c63ff !important;
+  color: white !important;
+}
+
+/* ===========================
+   🌟 Table Styling
+   =========================== */
+.table {
+  margin-top: 1.5rem !important;
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.table thead {
+  background-color: #3d3b8e;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+}
+
+.table td, 
+.table th {
+  vertical-align: middle !important;
+  text-align: center;
+}
+
+.table tbody tr:hover {
+  background-color: #f2f3ff;
+  transition: background-color 0.3s;
+}
+
+/* ===========================
+   🌟 Buttons
+   =========================== */
+.btn-info {
+  background-color: #0dcaf0;
+  border-color: #0dcaf0;
+  color: white;
+  transition: all 0.2s ease;
+}
+
+.btn-info:hover {
+  background-color: #31d2f2;
+  border-color: #31d2f2;
+}
+
+.btn-warning {
+  background-color: #ffc107;
+  border-color: #ffc107;
+  color: white;
+  transition: all 0.2s ease;
+}
+
+.btn-warning:hover {
+  background-color: #ffca2c;
+  border-color: #ffca2c;
+}
+
+.btn-danger {
+  background-color: #dc3545;
+  border-color: #dc3545;
+  transition: all 0.2s ease;
+}
+
+.btn-danger:hover {
+  background-color: #c82333;
+  border-color: #bd2130;
+}
+
+/* ===========================
+   🌟 Responsive Design
+   =========================== */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 1.6rem;
+  }
+
+  .section-header {
+    padding: 1.5rem;
+  }
+
+  .table th, .table td {
+    font-size: 0.9re
+  }
+
+  .d-flex.gap-3 {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .d-flex.gap-3 button {
+    width: 100%;
+  }
+}
